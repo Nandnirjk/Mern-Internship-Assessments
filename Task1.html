@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>User Form</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+.container {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.gender label {
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px;
+    background: teal;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>User Personal Information</h2>
+
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Rahul Kumar">
+
+        <label>Email</label>
+        <input type="email" placeholder="example@gmail.com">
+
+        <label>Password</label>
+        <input type="password">
+
+        <label>Confirm Password</label>
+        <input type="password">
+
+        <label>Gender</label>
+        <div class="gender">
+            <label><input type="radio" name="g"> Male</label>
+            <label><input type="radio" name="g"> Female</label>
+            <label><input type="radio" name="g"> Others</label>
+        </div>
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Address</label>
+        <textarea></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>

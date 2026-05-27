@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Feedback Form</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+.container {
+    width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+input {
+    padding: 6px;
+    margin: 5px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+td, th {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+th {
+    background: #eee;
+}
+
+.star {
+    color: orange;
+    font-size: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Feedback Form</h2>
+
+    <form>
+        <label>Name</label><br>
+        <input type="text" placeholder="First Name">
+        <input type="text" placeholder="Last Name"><br>
+
+        <label>Email</label><br>
+        <input type="email" style="width:100%;"><br>
+
+        <label>Your Experience</label>
+        <div class="star">★★★★★</div>
+
+        <p>How satisfied are you with:</p>
+
+        <table>
+            <tr>
+                <th></th>
+                <th>Very Unsatisfied</th>
+                <th>Unsatisfied</th>
+                <th>Neutral</th>
+                <th>Satisfied</th>
+                <th>Very Satisfied</th>
+            </tr>
+
+            <tr>
+                <td>Purchase</td>
+                <td><input type="radio" name="p"></td>
+                <td><input type="radio" name="p"></td>
+                <td><input type="radio" name="p"></td>
+                <td><input type="radio" name="p"></td>
+                <td><input type="radio" name="p"></td>
+            </tr>
+
+            <tr>
+                <td>Service</td>
+                <td><input type="radio" name="s"></td>
+                <td><input type="radio" name="s"></td>
+                <td><input type="radio" name="s"></td>
+                <td><input type="radio" name="s"></td>
+                <td><input type="radio" name="s"></td>
+            </tr>
+
+            <tr>
+                <td>Company</td>
+                <td><input type="radio" name="c"></td>
+                <td><input type="radio" name="c"></td>
+                <td><input type="radio" name="c"></td>
+                <td><input type="radio" name="c"></td>
+                <td><input type="radio" name="c"></td>
+            </tr>
+        </table>
+
+        <p>How likely are you to:</p>
+
+        <table>
+            <tr>
+                <th></th>
+                <th>Very Unlikely</th>
+                <th>Unlikely</th>
+                <th>Neutral</th>
+                <th>Likely</th>
+                <th>Very Likely</th>
+            </tr>
+
+            <tr>
+                <td>Buy again</td>
+                <td><input type="radio" name="b"></td>
+                <td><input type="radio" name="b"></td>
+                <td><input type="radio" name="b"></td>
+                <td><input type="radio" name="b"></td>
+                <td><input type="radio" name="b"></td>
+            </tr>
+
+            <tr>
+                <td>Recommend</td>
+                <td><input type="radio" name="r"></td>
+                <td><input type="radio" name="r"></td>
+                <td><input type="radio" name="r"></td>
+                <td><input type="radio" name="r"></td>
+                <td><input type="radio" name="r"></td>
+            </tr>
+        </table>
+
+    </form>
+</div>
+
+</body>
+</html>
