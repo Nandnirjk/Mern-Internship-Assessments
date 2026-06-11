@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body onload="showWelcome()">
+
+<div id="toast"></div>
+
+<nav class="navbar">
+
+    <div class="logo">
+        Auth System
+    </div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Profile</a></li>
+        <li><a href="#">Dashboard</a></li>
+    </ul>
+
+    <button class="nav-btn" onclick="logout()">
+        Logout
+    </button>
+
+</nav>
+
+<div class="dashboard">
+
+    <div class="hero">
+
+        <h1 id="greeting"></h1>
+
+        <h2 id="welcomeText"></h2>
+
+        <p>
+            Secure Authentication Dashboard
+        </p>
+
+    </div>
+
+    <div class="top-section">
+
+        <div class="profile-card">
+
+            <div class="avatar" id="avatar">
+            </div>
+
+            <h3 id="profileName"></h3>
+
+            <p id="profileEmail"></p>
+
+            <p id="profilePhone"></p>
+
+            <button
+                class="edit-btn"
+                onclick="editProfile()">
+
+                Edit Profile
+
+            </button>
+
+        </div>
+
+        <div class="clock-card">
+
+            <h3>Current Time</h3>
+
+            <h2 id="clock"></h2>
+
+            <p id="date"></p>
+
+        </div>
+
+    </div>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3>Total Logins</h3>
+            <p id="loginCount"></p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Last Login</h3>
+            <p id="lastLogin"></p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Account Status</h3>
+            <p>Active ✅</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Security</h3>
+            <p>Protected 🔒</p>
+        </div>
+
+    </div>
+
+    <div class="theme-box">
+
+        <button
+            class="theme-btn"
+            onclick="toggleTheme()">
+
+            🌙 Dark / ☀ Light
+
+        </button>
+
+    </div>
+
+</div>
+
+<footer>
+
+    © 2026 User Authentication System
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
